@@ -31,7 +31,7 @@ html, body {
 
 body {
   transition: background-color 0.3s ease, color 0.3s ease;
-  overflow: visible;
+  overflow-x: clip; /* Clips horizontal overflow without triggering an extra vertical scrollbar */
 }
 
 /* Glassmorphism Utilities */
@@ -89,9 +89,18 @@ body {
 /* Parallax Background */
 .parallax-bg {
   background-attachment: fixed;
-  background-position: center;
+  background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
+}
+
+/* Disable fixed attachment on mobile — not supported on iOS/Android,
+   which causes the image to appear cropped on the right side */
+@media (max-width: 768px) {
+  .parallax-bg {
+    background-attachment: scroll;
+    background-position: center center;
+  }
 }
 
 /* Custom Scrollbar */

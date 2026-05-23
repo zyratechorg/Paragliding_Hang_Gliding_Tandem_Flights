@@ -17,7 +17,7 @@
                     colors: {
                         primary: '#0284c7',
                         'primary-dark': '#0369a1',
-                        accent: '#ea580c',
+                        accent: '#0ea5e9',
                     },
                     fontFamily: {
                         sans: ['Inter', 'sans-serif'],
@@ -53,10 +53,19 @@
 
                 <!-- Desktop Menu -->
                 <div class="hidden lg:flex items-center gap-8">
-                    <a href="index.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">Home</a>
-                    <a href="index-2.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">Home 2</a>
+                    <!-- Home Dropdown -->
+                    <div class="relative group py-3">
+                        <button class="flex items-center gap-1 text-black dark:text-white hover:text-primary font-medium transition-colors outline-none focus:outline-none">
+                            Home <i class="ph ph-caret-down text-sm transition-transform duration-300 group-hover:rotate-180"></i>
+                        </button>
+                        <!-- Dropdown Menu -->
+                        <div class="absolute top-full left-0 mt-1 w-40 rounded-xl glass bg-white/95 dark:bg-slate-900/95 border border-slate-200/50 dark:border-slate-800/50 shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50 py-2">
+                            <a href="index.html" class="block px-4 py-2 text-sm text-black dark:text-white hover:text-primary hover:bg-slate-100/50 dark:hover:bg-slate-800/50 transition-colors">Home 1</a>
+                            <a href="index-2.html" class="block px-4 py-2 text-sm text-black dark:text-white hover:text-primary hover:bg-slate-100/50 dark:hover:bg-slate-800/50 transition-colors">Home 2</a>
+                        </div>
+                    </div>
                     <a href="about.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">About</a>
-                    <a href="services.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">Services</a>
+                    <a href="services.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">Flights</a>
                     <a href="pricing.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">Pricing</a>
                     <a href="contact.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">Contact</a>
                 </div>
@@ -72,8 +81,12 @@
                         <i class="ph ph-moon text-xl dark-mode-icon"></i>
                         <i class="ph ph-sun text-xl light-mode-icon text-yellow-300"></i>
                     </button>
+                    <!-- Login -->
+                    <a href="login.html" id="header-login-link" class="hidden lg:flex btn-premium bg-primary text-white px-6 py-2.5 rounded-full font-semibold shadow-lg shadow-primary/30 hover:-translate-y-1 transition-transform">
+                        Login
+                    </a>
                     <!-- CTA -->
-                    <a href="booking.html" class="hidden lg:flex btn-premium bg-primary text-white px-6 py-2.5 rounded-full font-semibold shadow-lg shadow-primary/30 hover:-translate-y-1 transition-transform">
+                    <a href="booking.html" class="hidden lg:flex btn-premium bg-primary text-white px-6 py-2.5 rounded-full font-semibold shadow-lg shadow-primary/30 hover:-translate-y-1 transition-transform ml-2">
                         Book Now
                     </a>
 
@@ -93,11 +106,12 @@
         <a href="index.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Home</a>
         <a href="index-2.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Home 2</a>
         <a href="about.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">About</a>
-        <a href="services.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Services</a>
+        <a href="services.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Flights</a>
         <a href="pricing.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Pricing</a>
         <a href="contact.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Contact</a>
+        <a href="login.html" id="mobile-login-link" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Login</a>
         
-        <a href="booking.html" class="mt-8 bg-primary text-white text-center py-4 rounded-xl font-bold shadow-lg shadow-primary/20 w-full text-xl">Book Now</a>
+        <a href="booking.html" class="mt-8 btn-premium bg-primary text-white text-center py-4 rounded-full font-bold shadow-lg shadow-primary/20 w-full text-xl">Book Now</a>
     </div>
 
     <!-- 1. Cinematic Hero Banner -->
@@ -141,7 +155,7 @@
                     <div class="h-80 overflow-hidden">
                         <img src="assets/images/tandem_flight_closeup_1778495996469.png" alt="Paragliding Tandem" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
                     </div>
-                    <div class="p-8 relative bg-white dark:bg-slate-800 text-center">
+                    <div class="pt-14 pb-8 px-8 relative bg-white dark:bg-slate-800 text-center">
                         <div class="absolute -top-10 left-1/2 -translate-x-1/2 bg-primary text-white w-20 h-20 rounded-full flex items-center justify-center text-3xl shadow-lg border-4 border-white dark:border-slate-800 z-10">
                             <i class="ph ph-parachute"></i>
                         </div>
@@ -160,7 +174,7 @@
                     <div class="h-80 overflow-hidden">
                         <img src="assets/images/hang_gliding_valley_1778495978898.png" alt="Hang Gliding Tandem" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
                     </div>
-                    <div class="p-8 relative bg-white dark:bg-slate-800 text-center">
+                    <div class="pt-14 pb-8 px-8 relative bg-white dark:bg-slate-800 text-center">
                         <div class="absolute -top-10 left-1/2 -translate-x-1/2 bg-accent text-white w-20 h-20 rounded-full flex items-center justify-center text-3xl shadow-lg border-4 border-white dark:border-slate-800 z-10">
                             <i class="ph ph-paper-plane-tilt"></i>
                         </div>
@@ -171,6 +185,200 @@
                             <li class="flex items-center gap-2 text-sm font-medium"><i class="ph-fill ph-wind text-accent"></i> High-Speed Thrill</li>
                         </ul>
                         <div class="inline-flex items-center gap-2 text-accent font-bold transition-colors whitespace-nowrap">Explore Flight <i class="ph-bold ph-arrow-right"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2.5 Adventure Comparison Guide & Key Flight Specs -->
+    <section class="py-24 bg-gradient-to-b from-white to-slate-100 dark:from-slate-900 dark:to-slate-800/40 relative overflow-hidden">
+        <!-- Ambient decorative shapes -->
+        <div class="absolute -top-40 left-1/4 w-96 h-96 bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-40 right-1/4 w-96 h-96 bg-accent/5 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-primary font-bold tracking-wider uppercase text-sm mb-2 block">Adventure Guide</span>
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">Paragliding vs <span class="text-primary">Hang Gliding</span></h2>
+                <p class="text-black dark:text-slate-400 text-lg">Compare flight durations, costs, launch sites, safety standards, and age requirements side-by-side to choose your ultimate flight.</p>
+            </div>
+
+            <!-- Dashboard Grid -->
+            <div class="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto items-stretch">
+                <!-- Paragliding Comparison Card -->
+                <div class="glass bg-white/70 dark:bg-slate-800/40 rounded-3xl border border-slate-200/60 dark:border-slate-700/60 overflow-hidden shadow-2xl flex flex-col justify-between group hover:shadow-primary/5 hover:border-primary/30 transition-all duration-300" data-aos="fade-right">
+                    <div>
+                        <!-- Image Header -->
+                        <div class="h-64 relative overflow-hidden">
+                            <img src="assets/images/tandem_flight_closeup_1778495996469.png" alt="Paragliding Experience" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"></div>
+                            
+                            <!-- Badges -->
+                            <div class="absolute top-4 left-4 bg-primary text-white text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wider shadow">
+                                Seated Flight
+                            </div>
+                            <div class="absolute bottom-4 right-4 text-right">
+                                <p class="text-[10px] text-slate-300 uppercase tracking-widest font-bold">Standard Cost</p>
+                                <p class="text-3xl font-black text-white">$199<span class="text-xs font-normal"> /person</span></p>
+                            </div>
+                        </div>
+
+                        <!-- Card Contents -->
+                        <div class="p-8">
+                            <div class="flex items-center gap-3 mb-6">
+                                <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary text-xl">
+                                    <i class="ph ph-parachute"></i>
+                                </div>
+                                <h3 class="text-2xl font-bold">Tandem Paragliding</h3>
+                            </div>
+
+                            <p class="text-black dark:text-slate-400 text-sm leading-relaxed mb-6">
+                                Perfect for a peaceful, slow-paced soaring experience. You sit in a comfortable lounge harness right in front of your certified pilot, feeling like you are floating in an armchair. Perfect for panoramic sightseers!
+                            </p>
+
+                            <!-- Specifications Grid -->
+                            <div class="grid grid-cols-2 gap-4 border-t border-slate-100 dark:border-slate-700/50 pt-6">
+                                <!-- Duration -->
+                                <div class="flex gap-3">
+                                    <i class="ph-bold ph-clock text-primary text-xl mt-0.5"></i>
+                                    <div>
+                                        <h5 class="text-xs font-bold uppercase tracking-wider text-slate-400">Flight Duration</h5>
+                                        <p class="text-sm font-bold text-black dark:text-slate-200">20-30 Mins Airtime</p>
+                                    </div>
+                                </div>
+                                <!-- Age limit -->
+                                <div class="flex gap-3">
+                                    <i class="ph-bold ph-identification-card text-primary text-xl mt-0.5"></i>
+                                    <div>
+                                        <h5 class="text-xs font-bold uppercase tracking-wider text-slate-400">Age Criteria</h5>
+                                        <p class="text-sm font-bold text-black dark:text-slate-200">6+ Years & Above</p>
+                                    </div>
+                                </div>
+                                <!-- Launch site -->
+                                <div class="flex gap-3 mt-2">
+                                    <i class="ph-bold ph-map-pin text-primary text-xl mt-0.5"></i>
+                                    <div>
+                                        <h5 class="text-xs font-bold uppercase tracking-wider text-slate-400">Flight Locations</h5>
+                                        <p class="text-sm font-bold text-black dark:text-slate-200">Summit Peak & Sunset Canyon</p>
+                                    </div>
+                                </div>
+                                <!-- Takeoff type -->
+                                <div class="flex gap-3 mt-2">
+                                    <i class="ph-bold ph-scales text-primary text-xl mt-0.5"></i>
+                                    <div>
+                                        <h5 class="text-xs font-bold uppercase tracking-wider text-slate-400">Takeoff Effort</h5>
+                                        <p class="text-sm font-bold text-black dark:text-slate-200">Brisk walk / short jog</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Safety system list -->
+                            <div class="mt-6 p-4 rounded-2xl bg-primary/5 dark:bg-primary/10 border border-primary/10">
+                                <h4 class="text-xs font-bold uppercase tracking-wider text-primary mb-2 flex items-center gap-1.5">
+                                    <i class="ph-bold ph-shield-check"></i> Primary Safety Systems
+                                </h4>
+                                <ul class="text-xs space-y-1 text-black dark:text-slate-300">
+                                    <li class="flex items-center gap-1.5"><i class="ph-fill ph-circle text-[6px] text-primary"></i> Underseat rescue emergency reserve parachute</li>
+                                    <li class="flex items-center gap-1.5"><i class="ph-fill ph-circle text-[6px] text-primary"></i> Daily line porosity & flight canopy check</li>
+                                    <li class="flex items-center gap-1.5"><i class="ph-fill ph-circle text-[6px] text-primary"></i> Pre-flight safety briefing & equipment lock</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-8 pb-8">
+                        <a href="booking.html" class="w-full btn-premium bg-primary text-white py-3.5 rounded-full font-bold text-sm text-center block shadow-lg shadow-primary/20 hover:shadow-xl transition-all">
+                            Book Paragliding Flight
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hang Gliding Comparison Card -->
+                <div class="glass bg-white/70 dark:bg-slate-800/40 rounded-3xl border border-slate-200/60 dark:border-slate-700/60 overflow-hidden shadow-2xl flex flex-col justify-between group hover:shadow-accent/5 hover:border-accent/30 transition-all duration-300" data-aos="fade-left">
+                    <div>
+                        <!-- Image Header -->
+                        <div class="h-64 relative overflow-hidden">
+                            <img src="assets/images/hang_gliding_valley_1778495978898.png" alt="Hang Gliding Experience" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"></div>
+                            
+                            <!-- Badges -->
+                            <div class="absolute top-4 left-4 bg-accent text-white text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wider shadow">
+                                Prone Flight (Superman Style)
+                            </div>
+                            <div class="absolute bottom-4 right-4 text-right">
+                                <p class="text-[10px] text-slate-300 uppercase tracking-widest font-bold">Standard Cost</p>
+                                <p class="text-3xl font-black text-white">$249<span class="text-xs font-normal"> /person</span></p>
+                            </div>
+                        </div>
+
+                        <!-- Card Contents -->
+                        <div class="p-8">
+                            <div class="flex items-center gap-3 mb-6">
+                                <div class="w-10 h-10 rounded-full bg-accent/10 flex items-center justify-center text-accent text-xl">
+                                    <i class="ph ph-paper-plane-tilt"></i>
+                                </div>
+                                <h3 class="text-2xl font-bold">Tandem Hang Gliding</h3>
+                            </div>
+
+                            <p class="text-black dark:text-slate-400 text-sm leading-relaxed mb-6">
+                                The ultimate wing experience for adrenaline lovers. Strapped face-down side-by-side with your pilot inside a dynamic streamline cocoon, you control high-speed glides and execute fast swoops.
+                            </p>
+
+                            <!-- Specifications Grid -->
+                            <div class="grid grid-cols-2 gap-4 border-t border-slate-100 dark:border-slate-700/50 pt-6">
+                                <!-- Duration -->
+                                <div class="flex gap-3">
+                                    <i class="ph-bold ph-clock text-accent text-xl mt-0.5"></i>
+                                    <div>
+                                        <h5 class="text-xs font-bold uppercase tracking-wider text-slate-400">Flight Duration</h5>
+                                        <p class="text-sm font-bold text-black dark:text-slate-200">15-25 Mins Airtime</p>
+                                    </div>
+                                </div>
+                                <!-- Age limit -->
+                                <div class="flex gap-3">
+                                    <i class="ph-bold ph-identification-card text-accent text-xl mt-0.5"></i>
+                                    <div>
+                                        <h5 class="text-xs font-bold uppercase tracking-wider text-slate-400">Age Criteria</h5>
+                                        <p class="text-sm font-bold text-black dark:text-slate-200">12+ Years & Above</p>
+                                    </div>
+                                </div>
+                                <!-- Launch site -->
+                                <div class="flex gap-3 mt-2">
+                                    <i class="ph-bold ph-map-pin text-accent text-xl mt-0.5"></i>
+                                    <div>
+                                        <h5 class="text-xs font-bold uppercase tracking-wider text-slate-400">Flight Locations</h5>
+                                        <p class="text-sm font-bold text-black dark:text-slate-200">Valley Ridge & Summit Peak</p>
+                                    </div>
+                                </div>
+                                <!-- Takeoff type -->
+                                <div class="flex gap-3 mt-2">
+                                    <i class="ph-bold ph-scales text-accent text-xl mt-0.5"></i>
+                                    <div>
+                                        <h5 class="text-xs font-bold uppercase tracking-wider text-slate-400">Takeoff Effort</h5>
+                                        <p class="text-sm font-bold text-black dark:text-slate-200">Fast sprint to launch edge</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Safety system list -->
+                            <div class="mt-6 p-4 rounded-2xl bg-accent/5 dark:bg-accent/10 border border-accent/10">
+                                <h4 class="text-xs font-bold uppercase tracking-wider text-accent mb-2 flex items-center gap-1.5">
+                                    <i class="ph-bold ph-shield-check"></i> Primary Safety Systems
+                                </h4>
+                                <ul class="text-xs space-y-1 text-black dark:text-slate-300">
+                                    <li class="flex items-center gap-1.5"><i class="ph-fill ph-circle text-[6px] text-accent"></i> High-strength rigid aluminum internal airframe</li>
+                                    <li class="flex items-center gap-1.5"><i class="ph-fill ph-circle text-[6px] text-accent"></i> Certified speed-rated emergency rescue glider parachute</li>
+                                    <li class="flex items-center gap-1.5"><i class="ph-fill ph-circle text-[6px] text-accent"></i> Daily flight cable rigging tension and key lock check</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-8 pb-8">
+                        <a href="booking.html" class="w-full btn-premium bg-accent text-white py-3.5 rounded-full font-bold text-sm text-center block shadow-lg shadow-accent/20 hover:shadow-xl transition-all">
+                            Book Hang Gliding Flight
+                        </a>
                     </div>
                 </div>
             </div>
@@ -410,13 +618,62 @@
                 </div>
 
                 <!-- Gift Certificate -->
-                <div class="lg:w-2/5 bg-gradient-to-br from-primary to-accent p-10 md:p-16 text-white flex flex-col justify-center relative overflow-hidden">
-                    <i class="ph-bold ph-gift text-[150px] absolute -top-10 -right-10 opacity-10 rotate-12"></i>
-                    <h3 class="text-3xl font-bold mb-4 relative z-10">Give the Gift of Flight</h3>
-                    <p class="mb-8 text-white/90 relative z-10 text-lg">Surprise someone special with a memory that will last a lifetime. Digital and physical gift certificates available.</p>
-                    <a href="services.html#gifts" class="glass inline-flex items-center justify-center text-center font-bold py-3 px-8 rounded-full hover:bg-white hover:text-primary transition-colors relative z-10 whitespace-nowrap">
-                        Buy Gift Certificate
-                    </a>
+                <div class="lg:w-2/5 bg-gradient-to-br from-primary to-accent p-10 md:p-12 text-white flex flex-col justify-between relative overflow-hidden">
+                    <i class="ph-bold ph-gift text-[150px] absolute -top-10 -right-10 opacity-10 rotate-12 pointer-events-none"></i>
+                    
+                    <div class="relative z-10 mb-6">
+                        <h3 class="text-3xl font-bold mb-3">Give the Gift of Flight</h3>
+                        <p class="text-white/90 text-sm leading-relaxed">Surprise someone special with a memory that will last a lifetime. Digital and physical gift certificates available.</p>
+                    </div>
+                    
+                    <!-- Gift Certificate Visual Preview -->
+                    <div class="relative z-10 mb-6 p-6 rounded-2xl bg-white/10 dark:bg-black/20 border border-white/20 shadow-xl overflow-hidden backdrop-blur-md w-full max-w-sm mx-auto">
+                        <!-- Decorative glow -->
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-white/10 rounded-full blur-xl pointer-events-none"></div>
+                        
+                        <!-- Card Header -->
+                        <div class="flex justify-between items-start mb-6">
+                            <div>
+                                <p class="text-[9px] uppercase tracking-widest text-white/80 font-bold">Tandem Flight Pass</p>
+                                <h4 class="text-base font-black tracking-tight text-white mt-0.5">AeroGlide Gift Certificate</h4>
+                            </div>
+                            <i class="ph-fill ph-gift text-2xl text-white"></i>
+                        </div>
+                        
+                        <!-- Card Details -->
+                        <div class="flex justify-between items-end mt-4">
+                            <div>
+                                <p class="text-[8px] uppercase tracking-wider text-white/60">Authorized Signature</p>
+                                <p class="text-[11px] font-serif italic text-white mt-0.5">AeroGlide Flight Team</p>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-[8px] uppercase tracking-wider text-white/60">Value</p>
+                                <p class="text-base font-black text-white">$199 / $249</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative z-10 w-full mb-6">
+                        <a href="services.html#gifts" class="btn-premium bg-white text-primary-dark inline-flex items-center justify-center text-center font-bold py-3.5 px-8 rounded-full transition-all relative w-full shadow-lg">
+                            Buy Gift Certificate
+                        </a>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="relative z-10 mt-2 grid grid-cols-3 gap-2 border-t border-white/15 pt-6 text-center text-white/95">
+                        <div class="flex flex-col items-center">
+                            <i class="ph-bold ph-shield-check text-lg mb-1 text-white"></i>
+                            <span class="text-[9px] font-bold leading-tight uppercase tracking-wider">100% Secure</span>
+                        </div>
+                        <div class="flex flex-col items-center">
+                            <i class="ph-bold ph-cloud-rain text-lg mb-1 text-white"></i>
+                            <span class="text-[9px] font-bold leading-tight uppercase tracking-wider">Weather Shield</span>
+                        </div>
+                        <div class="flex flex-col items-center">
+                            <i class="ph-bold ph-lightning text-lg mb-1 text-white"></i>
+                            <span class="text-[9px] font-bold leading-tight uppercase tracking-wider">Instant PDF</span>
+                        </div>
+                    </div>
                 </div>
 
             </div>

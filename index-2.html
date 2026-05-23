@@ -15,7 +15,7 @@
                     colors: {
                         primary: '#0284c7',
                         'primary-dark': '#0369a1',
-                        accent: '#ea580c',
+                        accent: '#0ea5e9',
                     },
                     fontFamily: {
                         sans: ['Inter', 'sans-serif'],
@@ -43,10 +43,19 @@
 
                 <!-- Desktop Menu -->
                 <div class="hidden lg:flex items-center gap-8">
-                    <a href="index.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">Home</a>
-                    <a href="index-2.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">Home 2</a>
+                    <!-- Home Dropdown -->
+                    <div class="relative group py-3">
+                        <button class="flex items-center gap-1 text-black dark:text-white hover:text-primary font-medium transition-colors outline-none focus:outline-none">
+                            Home <i class="ph ph-caret-down text-sm transition-transform duration-300 group-hover:rotate-180"></i>
+                        </button>
+                        <!-- Dropdown Menu -->
+                        <div class="absolute top-full left-0 mt-1 w-40 rounded-xl glass bg-white/95 dark:bg-slate-900/95 border border-slate-200/50 dark:border-slate-800/50 shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50 py-2">
+                            <a href="index.html" class="block px-4 py-2 text-sm text-black dark:text-white hover:text-primary hover:bg-slate-100/50 dark:hover:bg-slate-800/50 transition-colors">Home 1</a>
+                            <a href="index-2.html" class="block px-4 py-2 text-sm text-black dark:text-white hover:text-primary hover:bg-slate-100/50 dark:hover:bg-slate-800/50 transition-colors">Home 2</a>
+                        </div>
+                    </div>
                     <a href="about.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">About</a>
-                    <a href="services.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">Services</a>
+                    <a href="services.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">Flights</a>
                     <a href="pricing.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">Pricing</a>
                     <a href="contact.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">Contact</a>
                 </div>
@@ -62,8 +71,12 @@
                         <i class="ph ph-moon text-xl dark-mode-icon"></i>
                         <i class="ph ph-sun text-xl light-mode-icon text-yellow-300"></i>
                     </button>
+                    <!-- Login -->
+                    <a href="login.html" id="header-login-link" class="hidden lg:flex btn-premium bg-primary text-white px-6 py-2.5 rounded-full font-semibold shadow-lg shadow-primary/30 hover:-translate-y-1 transition-transform">
+                        Login
+                    </a>
                     <!-- CTA -->
-                    <a href="booking.html" class="hidden lg:flex btn-premium bg-primary text-white px-6 py-2.5 rounded-full font-semibold shadow-lg shadow-primary/30 hover:-translate-y-1 transition-transform">
+                    <a href="booking.html" class="hidden lg:flex btn-premium bg-primary text-white px-6 py-2.5 rounded-full font-semibold shadow-lg shadow-primary/30 hover:-translate-y-1 transition-transform ml-2">
                         Book Now
                     </a>
 
@@ -82,11 +95,12 @@
         <a href="index.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Home</a>
         <a href="index-2.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Home 2</a>
         <a href="about.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">About</a>
-        <a href="services.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Services</a>
+        <a href="services.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Flights</a>
         <a href="pricing.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Pricing</a>
         <a href="contact.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Contact</a>
+        <a href="login.html" id="mobile-login-link" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Login</a>
         
-        <a href="booking.html" class="mt-8 bg-primary text-white text-center py-4 rounded-xl font-bold shadow-lg shadow-primary/20 w-full text-xl">Book Now</a>
+        <a href="booking.html" class="mt-8 btn-premium bg-primary text-white text-center py-4 rounded-full font-bold shadow-lg shadow-primary/20 w-full text-xl">Book Now</a>
     </div>
 
     <!-- 1. Fullscreen Adventure Hero -->
@@ -94,16 +108,63 @@
         <div class="absolute inset-0 bg-white/50 dark:bg-black/70"></div>
         
         <div class="container mx-auto px-6 relative z-10 text-center mt-20" data-aos="zoom-in" data-aos-duration="1000">
-            <span class="inline-block border border-accent text-accent py-1 px-4 rounded-full text-sm font-bold tracking-widest uppercase mb-6 bg-accent/10 backdrop-blur-sm">Niche Adventure Tour</span>
+            <span class="inline-block border border-white/30 text-white py-1 px-4 rounded-full text-sm font-bold tracking-widest uppercase mb-6 bg-white/10 backdrop-blur-sm">Niche Adventure Tour</span>
             <h1 class="text-5xl md:text-8xl font-black text-black dark:text-white mb-6 uppercase tracking-tight">
-                Extreme <br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-accent to-yellow-500">Altitude</span>
+                Extreme <br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">Altitude</span>
             </h1>
             <p class="text-xl text-black dark:text-slate-200 mb-10 max-w-2xl mx-auto font-medium">
                 For the true adrenaline seeker. High-altitude thermal flights spanning cross-country with elite acrobatic maneuvers.
             </p>
-            <a href="#booking" class="btn-premium bg-accent text-white px-10 py-5 rounded-none font-bold text-lg hover:bg-accent-hover transition-colors inline-flex items-center gap-2">
+            <a href="#booking" class="btn-premium bg-primary text-white px-10 py-5 rounded-full font-bold text-lg inline-flex items-center gap-2 shadow-xl shadow-primary/40">
                 Start Your Mission <i class="ph-bold ph-arrow-down"></i>
             </a>
+        </div>
+    </section>
+
+    <!-- 1.5 Live Flight Log (XC Mission Board) -->
+    <section class="relative z-20 mt-12 max-w-6xl mx-auto px-6">
+        <div class="glass bg-white/70 dark:bg-slate-900/70 p-6 md:p-8 rounded-3xl border border-slate-200/50 dark:border-slate-800/50 shadow-2xl backdrop-blur-xl">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <!-- Title block -->
+                <div class="flex items-center gap-4 text-left">
+                    <span class="relative flex h-4 w-4">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-4 w-4 bg-red-500"></span>
+                    </span>
+                    <div>
+                        <h4 class="text-sm uppercase tracking-widest text-slate-500 dark:text-slate-400 font-bold">Telemetry Live Log</h4>
+                        <p class="text-xl font-black text-black dark:text-white mt-0.5">XC Mission Board</p>
+                    </div>
+                </div>
+                
+                <!-- Telemetry Items -->
+                <div class="flex-grow grid grid-cols-2 lg:grid-cols-4 gap-6 text-left border-t md:border-t-0 md:border-l border-slate-200/60 dark:border-slate-800/60 pt-6 md:pt-0 md:pl-8">
+                    <!-- Telemetry 1 -->
+                    <div>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 font-semibold uppercase tracking-wider">Active Flight</p>
+                        <p class="text-base font-bold text-black dark:text-white mt-1">Aero-09 (Launch Peak)</p>
+                        <p class="text-xs text-accent font-semibold mt-0.5">Altitude: 9,200 ft</p>
+                    </div>
+                    <!-- Telemetry 2 -->
+                    <div>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 font-semibold uppercase tracking-wider">Top Ascent Speed</p>
+                        <p class="text-base font-bold text-black dark:text-white mt-1">6.2 m/s (Thermal Lift)</p>
+                        <p class="text-xs text-green-500 font-semibold mt-0.5">Status: Rising</p>
+                    </div>
+                    <!-- Telemetry 3 -->
+                    <div>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 font-semibold uppercase tracking-wider">Duty Commander</p>
+                        <p class="text-base font-bold text-black dark:text-white mt-1">Capt. Aaron Sterling</p>
+                        <p class="text-xs text-slate-400 mt-0.5">XC Hours: 4,200 hrs</p>
+                    </div>
+                    <!-- Telemetry 4 -->
+                    <div>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 font-semibold uppercase tracking-wider">Recent Landings</p>
+                        <p class="text-base font-bold text-black dark:text-white mt-1">Valley Base Landing</p>
+                        <p class="text-xs text-slate-400 mt-0.5">Completed 12m ago</p>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -115,7 +176,10 @@
                 <p class="text-black dark:text-slate-400">Step-by-step breakdown of your extreme altitude experience.</p>
             </div>
 
-            <div class="relative border-l-4 border-slate-200 dark:border-slate-800 ml-6 md:ml-12 space-y-12">
+            <div class="relative border-l-4 md:border-l-0 border-slate-200 dark:border-slate-800 ml-6 md:ml-0 space-y-12">
+                <!-- Centered vertical line for desktop -->
+                <div class="hidden md:block absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-1 bg-slate-200 dark:bg-slate-800"></div>
+
                 <!-- Step 1 -->
                 <div class="relative pl-8 md:pl-0" data-aos="fade-left" data-aos-delay="0">
                     <div class="md:flex items-center justify-between">
@@ -123,7 +187,7 @@
                             <h3 class="text-2xl font-bold">Basecamp Briefing</h3>
                             <p class="text-black dark:text-slate-400">08:00 AM</p>
                         </div>
-                        <div class="absolute left-[-26px] md:left-1/2 md:-ml-[22px] w-10 h-10 rounded-full bg-accent text-white flex items-center justify-center font-bold border-4 border-white dark:border-slate-900 z-10 shadow-lg">
+                        <div class="absolute left-[-26px] md:left-1/2 md:-ml-[20px] w-10 h-10 rounded-full bg-accent text-white flex items-center justify-center font-bold border-4 border-white dark:border-slate-900 z-10 shadow-lg">
                             1
                         </div>
                         <div class="md:w-5/12 md:pl-8">
@@ -140,7 +204,7 @@
                             <h3 class="text-2xl font-bold">Ascent to Launch</h3>
                             <p class="text-black dark:text-slate-400">09:00 AM</p>
                         </div>
-                        <div class="absolute left-[-26px] md:left-1/2 md:-ml-[22px] w-10 h-10 rounded-full bg-accent text-white flex items-center justify-center font-bold border-4 border-white dark:border-slate-900 z-10 shadow-lg">
+                        <div class="absolute left-[-26px] md:left-1/2 md:-ml-[20px] w-10 h-10 rounded-full bg-accent text-white flex items-center justify-center font-bold border-4 border-white dark:border-slate-900 z-10 shadow-lg">
                             2
                         </div>
                         <div class="md:w-5/12 md:pr-8 text-right">
@@ -157,7 +221,7 @@
                             <h3 class="text-2xl font-bold text-accent">Cross-Country Flight</h3>
                             <p class="text-black dark:text-slate-400">10:30 AM</p>
                         </div>
-                        <div class="absolute left-[-26px] md:left-1/2 md:-ml-[22px] w-10 h-10 rounded-full bg-white text-accent flex items-center justify-center font-bold border-4 border-accent z-10 shadow-lg">
+                        <div class="absolute left-[-26px] md:left-1/2 md:-ml-[20px] w-10 h-10 rounded-full bg-white text-accent flex items-center justify-center font-bold border-4 border-accent z-10 shadow-lg">
                             3
                         </div>
                         <div class="md:w-5/12 md:pl-8">
@@ -202,6 +266,402 @@
                 </div>
                 <div class="order-1 md:order-2" data-aos="fade-left">
                     <img src="assets/images/launch_site_view_1778496013372.png" alt="Safety Check" class="rounded-3xl shadow-2xl w-full h-[500px] object-cover grayscale hover:grayscale-0 transition-all duration-700">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3.5 Elite Master Pilots -->
+    <section class="py-24 bg-white dark:bg-slate-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-accent font-bold tracking-wider uppercase text-sm mb-2 block">The Elite Team</span>
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">XC Mission <span class="text-accent">Commanders</span></h2>
+                <p class="text-slate-500 dark:text-slate-400 text-lg leading-relaxed">Your tandem flight will be commanded by master aviators with thousands of high-altitude cross-country and acrobatic flight hours.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Pilot 1 -->
+                <div class="glass bg-slate-50/50 dark:bg-slate-800/30 p-8 rounded-3xl border border-slate-200/50 dark:border-slate-800/50 shadow-lg text-center group hover:-translate-y-1 transition-all" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="w-32 h-32 rounded-full overflow-hidden mx-auto mb-6 border-4 border-accent/20 group-hover:border-accent transition-all relative">
+                        <div class="absolute inset-0 bg-accent/10 mix-blend-overlay animate-pulse"></div>
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80" alt="Capt. Aaron Sterling" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+                    </div>
+                    <span class="bg-accent/10 text-accent text-xs font-bold py-1 px-3 rounded-full uppercase tracking-wider">Acrobatic Expert</span>
+                    <h3 class="text-xl font-bold text-black dark:text-white mt-4 mb-1">Capt. Aaron Sterling</h3>
+                    <p class="text-xs text-slate-400 uppercase tracking-widest font-semibold mb-4">XC Hours: 4,500+ hrs</p>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 mb-6">Master in thermal hunting and high-G spirals. Loves showing passengers the sheer G-force power of gliders.</p>
+                    <div class="flex justify-center gap-2 text-xs text-slate-500 dark:text-slate-400 font-bold border-t border-slate-200/50 dark:border-slate-800/50 pt-4">
+                        <span>Tricks:</span>
+                        <span class="text-accent">Wingovers, Deep Spirals</span>
+                    </div>
+                </div>
+
+                <!-- Pilot 2 -->
+                <div class="glass bg-slate-50/50 dark:bg-slate-800/30 p-8 rounded-3xl border border-slate-200/50 dark:border-slate-800/50 shadow-lg text-center group hover:-translate-y-1 transition-all" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="w-32 h-32 rounded-full overflow-hidden mx-auto mb-6 border-4 border-accent/20 group-hover:border-accent transition-all relative">
+                        <div class="absolute inset-0 bg-accent/10 mix-blend-overlay animate-pulse"></div>
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80" alt="Marcus Vane" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+                    </div>
+                    <span class="bg-accent/10 text-accent text-xs font-bold py-1 px-3 rounded-full uppercase tracking-wider">Cross-Country Pioneer</span>
+                    <h3 class="text-xl font-bold text-black dark:text-white mt-4 mb-1">Marcus Vane</h3>
+                    <p class="text-xs text-slate-400 uppercase tracking-widest font-semibold mb-4">XC Hours: 5,200+ hrs</p>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 mb-6">Recognized pioneer in long-distance soaring. Successfully completed a 120km cross-country flight over the valley.</p>
+                    <div class="flex justify-center gap-2 text-xs text-slate-500 dark:text-slate-400 font-bold border-t border-slate-200/50 dark:border-slate-800/50 pt-4">
+                        <span>Specialty:</span>
+                        <span class="text-accent">Cloud Base Soaring</span>
+                    </div>
+                </div>
+
+                <!-- Pilot 3 -->
+                <div class="glass bg-slate-50/50 dark:bg-slate-800/30 p-8 rounded-3xl border border-slate-200/50 dark:border-slate-800/50 shadow-lg text-center group hover:-translate-y-1 transition-all" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="w-32 h-32 rounded-full overflow-hidden mx-auto mb-6 border-4 border-accent/20 group-hover:border-accent transition-all relative">
+                        <div class="absolute inset-0 bg-accent/10 mix-blend-overlay animate-pulse"></div>
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80" alt="Helena Rostova" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+                    </div>
+                    <span class="bg-accent/10 text-accent text-xs font-bold py-1 px-3 rounded-full uppercase tracking-wider">Acrobatic Champion</span>
+                    <h3 class="text-xl font-bold text-black dark:text-white mt-4 mb-1">Helena Rostova</h3>
+                    <p class="text-xs text-slate-400 uppercase tracking-widest font-semibold mb-4">XC Hours: 3,900+ hrs</p>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 mb-6">Former competition acro champion. Delivers a highly dramatic, smooth, and dynamic acrobatic routine for bold passengers.</p>
+                    <div class="flex justify-center gap-2 text-xs text-slate-500 dark:text-slate-400 font-bold border-t border-slate-200/50 dark:border-slate-800/50 pt-4">
+                        <span>Tricks:</span>
+                        <span class="text-accent">SAT, Helicopter, Loops</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3.6 Immersive Equipment & Spec Panel -->
+    <section class="py-24 bg-slate-100 dark:bg-slate-800/30 border-t border-b border-slate-200/40 dark:border-slate-800/40">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <!-- Image specs -->
+                <div class="lg:w-1/2 w-full relative" data-aos="fade-right">
+                    <img src="assets/images/tandem_flight_closeup_1778495996469.png" alt="Safety Equipment" class="rounded-3xl shadow-2xl w-full object-cover h-[450px]">
+                    <div class="absolute inset-0 bg-accent/10 mix-blend-overlay rounded-3xl animate-pulse"></div>
+                    <!-- Absolute tags -->
+                    <div class="absolute bottom-6 left-6 glass bg-slate-900/80 p-4 rounded-xl border border-white/10 text-white">
+                        <p class="text-xs font-bold uppercase tracking-wider text-accent">Active Reserve Parachute</p>
+                        <h4 class="text-lg font-black mt-0.5">Secondary Safety System</h4>
+                    </div>
+                </div>
+                
+                <!-- Spec items -->
+                <div class="lg:w-1/2 w-full text-left" data-aos="fade-left">
+                    <span class="text-accent font-bold tracking-wider uppercase text-sm mb-2 block">Technical Performance</span>
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6">Engineered for the <span class="text-accent">Extreme</span></h2>
+                    <p class="text-slate-600 dark:text-slate-400 text-lg mb-8 leading-relaxed">Every glider, harness, and carabiner in our extreme tour is built with military-grade aerospace materials capable of handling up to 6G tolerances.</p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <!-- Spec 1 -->
+                        <div class="glass bg-white dark:bg-slate-800/50 p-6 rounded-2xl border border-slate-200/50 dark:border-slate-800/50 hover:shadow-md transition-shadow">
+                            <i class="ph-bold ph-wind text-3xl text-accent mb-3"></i>
+                            <h4 class="font-bold text-lg text-black dark:text-white">Glide Ratio: 11:1</h4>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">High-performance aerodynamic canopy designed for maximum cross-country soaring range.</p>
+                        </div>
+                        
+                        <!-- Spec 2 -->
+                        <div class="glass bg-white dark:bg-slate-800/50 p-6 rounded-2xl border border-slate-200/50 dark:border-slate-800/50 hover:shadow-md transition-shadow">
+                            <i class="ph-bold ph-trend-up text-3xl text-accent mb-3"></i>
+                            <h4 class="font-bold text-lg text-black dark:text-white">Thermal Efficiency</h4>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Canopy shape optimized to detect and circle in lightweight thermals for maximum altitude gain.</p>
+                        </div>
+
+                        <!-- Spec 3 -->
+                        <div class="glass bg-white dark:bg-slate-800/50 p-6 rounded-2xl border border-slate-200/50 dark:border-slate-800/50 hover:shadow-md transition-shadow">
+                            <i class="ph-bold ph-arrow-down-left text-3xl text-accent mb-3"></i>
+                            <h4 class="font-bold text-lg text-black dark:text-white">Acro G-Tolerance</h4>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Gliders rated for 6G load capacity to safely perform acrobatic wingovers, spirals, and loops.</p>
+                        </div>
+
+                        <!-- Spec 4 -->
+                        <div class="glass bg-white dark:bg-slate-800/50 p-6 rounded-2xl border border-slate-200/50 dark:border-slate-800/50 hover:shadow-md transition-shadow">
+                            <i class="ph-bold ph-shield text-3xl text-accent mb-3"></i>
+                            <h4 class="font-bold text-lg text-black dark:text-white">Dual Reserve Airbags</h4>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Passenger harnesses feature passive foam airbags and double underseat deployment reserve safety chutes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3.7 AeroGlide Extreme Flight Styles comparison -->
+    <section class="py-24 bg-slate-50 dark:bg-slate-900/60 relative overflow-hidden border-t border-b border-slate-100 dark:border-slate-800/80">
+        <!-- Neon decorative mesh -->
+        <div class="absolute -top-60 right-0 w-[500px] h-[500px] bg-accent/5 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-60 left-0 w-[500px] h-[500px] bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-accent font-bold tracking-wider uppercase text-sm mb-2 block">Mission Comparison</span>
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">Tactical Flight <span class="text-accent">Systems</span></h2>
+                <p class="text-slate-500 dark:text-slate-400 text-lg">Compare aerodynamic gliders, launch locations, G-force tolerances, costs, and safety backup systems.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto items-stretch">
+                <!-- Paragliding tactical view -->
+                <div class="glass bg-slate-900/5 dark:bg-slate-950/40 rounded-3xl border border-slate-200/50 dark:border-slate-800/50 overflow-hidden shadow-2xl flex flex-col justify-between group hover:border-primary/40 transition-all duration-300" data-aos="fade-right">
+                    <div>
+                        <!-- Image section -->
+                        <div class="h-64 relative overflow-hidden">
+                            <img src="assets/images/tandem_flight_closeup_1778495996469.png" alt="Extreme Paragliding" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/40 to-transparent"></div>
+                            
+                            <div class="absolute top-4 left-4 bg-primary text-white text-[10px] font-black px-3 py-1.5 rounded-full uppercase tracking-wider shadow border border-primary/20">
+                                Canopy Soaring
+                            </div>
+                            <div class="absolute bottom-4 right-4 text-right">
+                                <p class="text-[9px] text-slate-400 uppercase tracking-widest font-bold">Flight Ticket</p>
+                                <p class="text-3xl font-black text-white">$199<span class="text-xs font-normal text-slate-400"> /person</span></p>
+                            </div>
+                        </div>
+
+                        <!-- Details panel -->
+                        <div class="p-8">
+                            <div class="flex items-center gap-3 mb-6">
+                                <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary text-xl">
+                                    <i class="ph ph-parachute"></i>
+                                </div>
+                                <h3 class="text-2xl font-bold text-black dark:text-white">Tandem Paragliding</h3>
+                            </div>
+
+                            <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                                Experience continuous thermal soaring and dynamic carving in a premium comfort seating harness. Upright position allows for high panoramic views, long mountain traverses, and smooth alpine glides.
+                            </p>
+
+                            <!-- Spec grid -->
+                            <div class="grid grid-cols-2 gap-4 border-t border-slate-200/40 dark:border-slate-800/50 pt-6">
+                                <!-- Duration -->
+                                <div class="flex gap-3">
+                                    <i class="ph-bold ph-clock text-primary text-xl mt-0.5"></i>
+                                    <div>
+                                        <h5 class="text-xs font-bold uppercase tracking-wider text-slate-400">Flight Duration</h5>
+                                        <p class="text-sm font-bold text-black dark:text-slate-200">20-30 Mins Soar</p>
+                                    </div>
+                                </div>
+                                <!-- Age limit -->
+                                <div class="flex gap-3">
+                                    <i class="ph-bold ph-identification-card text-primary text-xl mt-0.5"></i>
+                                    <div>
+                                        <h5 class="text-xs font-bold uppercase tracking-wider text-slate-400">Age Criteria</h5>
+                                        <p class="text-sm font-bold text-black dark:text-slate-200">6+ Years & Above</p>
+                                    </div>
+                                </div>
+                                <!-- Locations -->
+                                <div class="flex gap-3 mt-2">
+                                    <i class="ph-bold ph-map-pin text-primary text-xl mt-0.5"></i>
+                                    <div>
+                                        <h5 class="text-xs font-bold uppercase tracking-wider text-slate-400">Target Launch</h5>
+                                        <p class="text-sm font-bold text-black dark:text-slate-200">Summit Peak & Sunset Canyon</p>
+                                    </div>
+                                </div>
+                                <!-- G-Force -->
+                                <div class="flex gap-3 mt-2">
+                                    <i class="ph-bold ph-scales text-primary text-xl mt-0.5"></i>
+                                    <div>
+                                        <h5 class="text-xs font-bold uppercase tracking-wider text-slate-400">Force Rating</h5>
+                                        <p class="text-sm font-bold text-black dark:text-slate-200">Up to 2.5G limits</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Safety check -->
+                            <div class="mt-6 p-4 rounded-2xl bg-primary/5 dark:bg-primary/10 border border-primary/10">
+                                <h4 class="text-xs font-bold uppercase tracking-wider text-primary mb-2 flex items-center gap-1.5">
+                                    <i class="ph-bold ph-shield-check"></i> Tactical Safety Equipment
+                                </h4>
+                                <ul class="text-xs space-y-1 text-slate-600 dark:text-slate-300">
+                                    <li class="flex items-center gap-1.5"><i class="ph-fill ph-circle text-[6px] text-primary"></i> Underseat spring-deployed rescue backup parachute</li>
+                                    <li class="flex items-center gap-1.5"><i class="ph-fill ph-circle text-[6px] text-primary"></i> 14cm shock-absorbing passive foam harness protector</li>
+                                    <li class="flex items-center gap-1.5"><i class="ph-fill ph-circle text-[6px] text-primary"></i> Certified Quick-Release steel locking carabiners</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-8 pb-8">
+                        <a href="booking.html" class="w-full btn-premium bg-primary text-white py-3.5 rounded-full font-bold text-sm text-center block shadow-lg shadow-primary/20 hover:shadow-xl transition-all">
+                            Initiate Paragliding
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hang gliding tactical view -->
+                <div class="glass bg-slate-900/5 dark:bg-slate-950/40 rounded-3xl border border-slate-200/50 dark:border-slate-800/50 overflow-hidden shadow-2xl flex flex-col justify-between group hover:border-accent/40 transition-all duration-300" data-aos="fade-left">
+                    <div>
+                        <!-- Image section -->
+                        <div class="h-64 relative overflow-hidden">
+                            <img src="assets/images/hang_gliding_valley_1778495978898.png" alt="Extreme Hang Gliding" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/40 to-transparent"></div>
+                            
+                            <div class="absolute top-4 left-4 bg-accent text-white text-[10px] font-black px-3 py-1.5 rounded-full uppercase tracking-wider shadow border border-accent/20">
+                                Prone Flying (Superman Cocoon)
+                            </div>
+                            <div class="absolute bottom-4 right-4 text-right">
+                                <p class="text-[9px] text-slate-400 uppercase tracking-widest font-bold">Flight Ticket</p>
+                                <p class="text-3xl font-black text-white">$249<span class="text-xs font-normal text-slate-400"> /person</span></p>
+                            </div>
+                        </div>
+
+                        <!-- Details panel -->
+                        <div class="p-8">
+                            <div class="flex items-center gap-3 mb-6">
+                                <div class="w-10 h-10 rounded-full bg-accent/10 flex items-center justify-center text-accent text-xl">
+                                    <i class="ph ph-paper-plane-tilt"></i>
+                                </div>
+                                <h3 class="text-2xl font-bold text-black dark:text-white">Tandem Hang Gliding</h3>
+                            </div>
+
+                            <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                                Harness absolute speed and high aerodynamic control. You fly prone in a dynamic layout cocoon strapped side-by-side with your elite pilot, executing sharp turns and direct windward dives.
+                            </p>
+
+                            <!-- Spec grid -->
+                            <div class="grid grid-cols-2 gap-4 border-t border-slate-200/40 dark:border-slate-800/50 pt-6">
+                                <!-- Duration -->
+                                <div class="flex gap-3">
+                                    <i class="ph-bold ph-clock text-accent text-xl mt-0.5"></i>
+                                    <div>
+                                        <h5 class="text-xs font-bold uppercase tracking-wider text-slate-400">Flight Duration</h5>
+                                        <p class="text-sm font-bold text-black dark:text-slate-200">15-25 Mins Mission</p>
+                                    </div>
+                                </div>
+                                <!-- Age limit -->
+                                <div class="flex gap-3">
+                                    <i class="ph-bold ph-identification-card text-accent text-xl mt-0.5"></i>
+                                    <div>
+                                        <h5 class="text-xs font-bold uppercase tracking-wider text-slate-400">Age Criteria</h5>
+                                        <p class="text-sm font-bold text-black dark:text-slate-200">12+ Years & Above</p>
+                                    </div>
+                                </div>
+                                <!-- Locations -->
+                                <div class="flex gap-3 mt-2">
+                                    <i class="ph-bold ph-map-pin text-accent text-xl mt-0.5"></i>
+                                    <div>
+                                        <h5 class="text-xs font-bold uppercase tracking-wider text-slate-400">Target Launch</h5>
+                                        <p class="text-sm font-bold text-black dark:text-slate-200">Valley Ridge & Summit Peak</p>
+                                    </div>
+                                </div>
+                                <!-- G-Force -->
+                                <div class="flex gap-3 mt-2">
+                                    <i class="ph-bold ph-scales text-accent text-xl mt-0.5"></i>
+                                    <div>
+                                        <h5 class="text-xs font-bold uppercase tracking-wider text-slate-400">Force Rating</h5>
+                                        <p class="text-sm font-bold text-black dark:text-slate-200">Up to 4G dynamic rating</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Safety check -->
+                            <div class="mt-6 p-4 rounded-2xl bg-accent/5 dark:bg-accent/10 border border-accent/10">
+                                <h4 class="text-xs font-bold uppercase tracking-wider text-accent mb-2 flex items-center gap-1.5">
+                                    <i class="ph-bold ph-shield-check"></i> Tactical Safety Equipment
+                                </h4>
+                                <ul class="text-xs space-y-1 text-slate-600 dark:text-slate-300">
+                                    <li class="flex items-center gap-1.5"><i class="ph-fill ph-circle text-[6px] text-accent"></i> Speed-rated backup emergency rescue glider canopy</li>
+                                    <li class="flex items-center gap-1.5"><i class="ph-fill ph-circle text-[6px] text-accent"></i> Aircraft-grade aluminum rigid leading edge frame</li>
+                                    <li class="flex items-center gap-1.5"><i class="ph-fill ph-circle text-[6px] text-accent"></i> Steel tension wires and redundant security flight locks</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-8 pb-8">
+                        <a href="booking.html" class="w-full btn-premium bg-accent text-white py-3.5 rounded-full font-bold text-sm text-center block shadow-lg shadow-accent/20 hover:shadow-xl transition-all">
+                            Initiate Hang Gliding
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3.8 High-Altitude Pricing Packages -->
+    <section class="py-24 bg-white dark:bg-slate-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-accent font-bold tracking-wider uppercase text-sm mb-2 block">Choose Your Mission</span>
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">Adrenaline <span class="text-accent">Pricing Plans</span></h2>
+                <p class="text-slate-500 dark:text-slate-400 text-lg leading-relaxed">Select the tier that matches your thirst for adventure. High-altitude take-offs and standard Go-Pro mount setups included in all packages.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+                <!-- Plan 1 -->
+                <div class="glass bg-slate-50/50 dark:bg-slate-800/20 p-8 rounded-3xl border border-slate-200/50 dark:border-slate-800/50 flex flex-col justify-between" data-aos="zoom-in" data-aos-delay="0">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block mb-2">Tier 01</span>
+                        <h3 class="text-2xl font-bold text-black dark:text-white mb-2">Thermal Glide</h3>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mb-6">Perfect introduction to extreme altitude gliding.</p>
+                        
+                        <div class="mb-8">
+                            <span class="text-4xl font-black text-black dark:text-white">$299</span>
+                            <span class="text-xs text-slate-400">/ per run</span>
+                        </div>
+                        
+                        <ul class="space-y-4 text-sm text-slate-600 dark:text-slate-300 border-t border-slate-200/50 dark:border-slate-800/50 pt-6">
+                            <li class="flex items-center gap-2"><i class="ph-bold ph-check text-accent"></i> 6,500 ft Launch Site</li>
+                            <li class="flex items-center gap-2"><i class="ph-bold ph-check text-accent"></i> 20-30 Mins Airtime</li>
+                            <li class="flex items-center gap-2"><i class="ph-bold ph-check text-accent"></i> Standard Thermal Updrafts</li>
+                            <li class="flex items-center gap-2 text-slate-400 line-through"><i class="ph-bold ph-x"></i> Acrobatic Stunt Routine</li>
+                            <li class="flex items-center gap-2 text-slate-400 line-through"><i class="ph-bold ph-x"></i> Cross-Country Distance</li>
+                        </ul>
+                    </div>
+                    <div class="mt-8">
+                        <a href="#booking" class="w-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 py-3.5 rounded-full font-bold text-sm block text-center shadow-lg transition-transform hover:-translate-y-0.5">Select Thermal Glide</a>
+                    </div>
+                </div>
+
+                <!-- Plan 2 -->
+                <div class="glass bg-white dark:bg-slate-800/50 p-8 rounded-3xl border-2 border-accent shadow-2xl flex flex-col justify-between relative scale-105" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-accent text-white text-[10px] font-bold px-4 py-1 rounded-full uppercase tracking-wider">RECOMMENDED</div>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-accent block mb-2">Tier 02</span>
+                        <h3 class="text-2xl font-bold text-black dark:text-white mb-2">Cross-Country Mission</h3>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mb-6">Long-distance thermal soaring over alpine peaks.</p>
+                        
+                        <div class="mb-8">
+                            <span class="text-4xl font-black text-black dark:text-white">$399</span>
+                            <span class="text-xs text-slate-400">/ per run</span>
+                        </div>
+                        
+                        <ul class="space-y-4 text-sm text-slate-600 dark:text-slate-300 border-t border-slate-200/50 dark:border-slate-800/50 pt-6">
+                            <li class="flex items-center gap-2"><i class="ph-bold ph-check text-accent"></i> 8,500 ft Extreme Launch</li>
+                            <li class="flex items-center gap-2"><i class="ph-bold ph-check text-accent"></i> 40-50 Mins Airtime</li>
+                            <li class="flex items-center gap-2"><i class="ph-bold ph-check text-accent"></i> Cloud Base XC Exploration</li>
+                            <li class="flex items-center gap-2"><i class="ph-bold ph-check text-accent"></i> Acro Maneuvers (Optional)</li>
+                            <li class="flex items-center gap-2"><i class="ph-bold ph-check text-accent"></i> Live Telemetry Access</li>
+                        </ul>
+                    </div>
+                    <div class="mt-8">
+                        <a href="#booking" class="w-full bg-accent text-white py-3.5 rounded-full font-bold text-sm block text-center shadow-lg transition-transform hover:-translate-y-0.5 shadow-accent/20">Select XC Mission</a>
+                    </div>
+                </div>
+
+                <!-- Plan 3 -->
+                <div class="glass bg-slate-50/50 dark:bg-slate-800/20 p-8 rounded-3xl border border-slate-200/50 dark:border-slate-800/50 flex flex-col justify-between" data-aos="zoom-in" data-aos-delay="200">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block mb-2">Tier 03</span>
+                        <h3 class="text-2xl font-bold text-black dark:text-white mb-2">Ultimate Acro Run</h3>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mb-6">Designed exclusively for core adrenaline junkies.</p>
+                        
+                        <div class="mb-8">
+                            <span class="text-4xl font-black text-black dark:text-white">$499</span>
+                            <span class="text-xs text-slate-400">/ per run</span>
+                        </div>
+                        
+                        <ul class="space-y-4 text-sm text-slate-600 dark:text-slate-300 border-t border-slate-200/50 dark:border-slate-800/50 pt-6">
+                            <li class="flex items-center gap-2"><i class="ph-bold ph-check text-accent"></i> 8,500 ft Extreme Launch</li>
+                            <li class="flex items-center gap-2"><i class="ph-bold ph-check text-accent"></i> 40-50 Mins Acrobatic Run</li>
+                            <li class="flex items-center gap-2"><i class="ph-bold ph-check text-accent"></i> Extreme Loops, SAT, Helicopters</li>
+                            <li class="flex items-center gap-2"><i class="ph-bold ph-check text-accent"></i> Up to 4.5G Force Experience</li>
+                            <li class="flex items-center gap-2"><i class="ph-bold ph-check text-accent"></i> High-Speed Precision Landing</li>
+                        </ul>
+                    </div>
+                    <div class="mt-8">
+                        <a href="#booking" class="w-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 py-3.5 rounded-full font-bold text-sm block text-center shadow-lg transition-transform hover:-translate-y-0.5">Select Ultimate Acro</a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -283,25 +743,101 @@
         </div>
     </section>
 
+    <!-- 5.5 Adrenaline Reviews (Testimonials) -->
+    <section class="py-24 bg-white dark:bg-slate-900 border-t border-slate-200/40 dark:border-slate-800/40">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-accent font-bold tracking-wider uppercase text-sm mb-2 block">Passenger Log</span>
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">Adrenaline <span class="text-accent">Reviews</span></h2>
+                <p class="text-slate-500 dark:text-slate-400 text-lg leading-relaxed">Read firsthand logs from passengers who experienced our extreme cross-country thermal runs and acrobatic loops.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="glass bg-slate-50/50 dark:bg-slate-800/30 p-8 rounded-3xl border border-slate-200/50 dark:border-slate-800/50 flex flex-col justify-between h-full hover:shadow-lg transition-shadow" data-aos="zoom-in" data-aos-delay="0">
+                    <div>
+                        <div class="flex text-yellow-400 mb-4 text-base">
+                            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                        </div>
+                        <p class="text-base italic text-slate-600 dark:text-slate-300 mb-8 leading-relaxed">"Aaron initiated a deep spiral dive at my request, pulling over 3Gs! The adrenaline rush was completely indescribable. Soaring next to cloud base at 9,000 ft was worth every single penny."</p>
+                    </div>
+                    <div class="flex items-center gap-4 border-t border-slate-200/50 dark:border-slate-800/50 pt-4 mt-auto">
+                        <div class="w-12 h-12 rounded-full overflow-hidden border border-accent/20">
+                            <img src="assets/images/sarah_jenkins.png" alt="Sarah Jenkins" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-black dark:text-white text-sm">Sarah Jenkins</h5>
+                            <p class="text-xs text-accent">Ultimate Acro Run</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="glass bg-slate-50/50 dark:bg-slate-800/30 p-8 rounded-3xl border border-slate-200/50 dark:border-slate-800/50 flex flex-col justify-between h-full hover:shadow-lg transition-shadow" data-aos="zoom-in" data-aos-delay="100">
+                    <div>
+                        <div class="flex text-yellow-400 mb-4 text-base">
+                            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                        </div>
+                        <p class="text-base italic text-slate-600 dark:text-slate-300 mb-8 leading-relaxed">"Long-distance cross-country flight was mind-blowing. Marcus has this incredible instinct for catching thermals. We stayed airborne for nearly an hour and covered 22 kilometers across the peaks!"</p>
+                    </div>
+                    <div class="flex items-center gap-4 border-t border-slate-200/50 dark:border-slate-800/50 pt-4 mt-auto">
+                        <div class="w-12 h-12 rounded-full overflow-hidden border border-accent/20">
+                            <img src="assets/images/michael_ross.png" alt="Michael Ross" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-black dark:text-white text-sm">Michael Ross</h5>
+                            <p class="text-xs text-accent">XC Mission Flight</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="glass bg-slate-50/50 dark:bg-slate-800/30 p-8 rounded-3xl border border-slate-200/50 dark:border-slate-800/50 flex flex-col justify-between h-full hover:shadow-lg transition-shadow" data-aos="zoom-in" data-aos-delay="200">
+                    <div>
+                        <div class="flex text-yellow-400 mb-4 text-base">
+                            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                        </div>
+                        <p class="text-base italic text-slate-600 dark:text-slate-300 mb-8 leading-relaxed">"Absolutely phenomenal safety protocols. Helena gave a super thorough briefing at basecamp. Once airborne, her control during acrobatic maneuvers like wingovers was spectacular."</p>
+                    </div>
+                    <div class="flex items-center gap-4 border-t border-slate-200/50 dark:border-slate-800/50 pt-4 mt-auto">
+                        <div class="w-12 h-12 rounded-full overflow-hidden border border-accent/20">
+                            <img src="assets/images/emma_lin.png" alt="Emma Lin" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-black dark:text-white text-sm">Emma Lin</h5>
+                            <p class="text-xs text-accent">Thermal Soaring Introduction</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- 6. Booking + Online Waiver CTA -->
     <section id="booking" class="py-24 bg-slate-100 dark:bg-slate-800/50">
         <div class="container mx-auto px-6 max-w-4xl text-center glass p-12 md:p-20 rounded-3xl relative overflow-hidden">
             <div class="absolute inset-0 bg-gradient-to-r from-transparent via-accent/5 to-transparent skew-x-12 translate-x-full group-hover:-translate-x-full transition-transform duration-1000"></div>
             
-            <h2 class="text-4xl md:text-6xl font-black mb-6 uppercase">Commit to the <br/><span class="text-accent">Drop</span></h2>
-            <p class="text-lg text-black dark:text-slate-400 mb-10">Secure your spot for the extreme altitude tour. Limited to 2 slots per day.</p>
+            <h2 class="text-3xl md:text-5xl font-bold mb-6 uppercase">Commit to the <br/><span class="text-accent">Drop</span></h2>
+            <p class="text-lg text-slate-600 dark:text-slate-400 mb-10">Secure your spot for the extreme altitude tour. Limited to 2 slots per day.</p>
             
             <form class="max-w-xl mx-auto space-y-4 mb-8">
-                <input type="text" placeholder="Full Name (as on ID)" class="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-lg px-4 py-3 focus:outline-none focus:border-accent">
-                <input type="email" placeholder="Email Address" class="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-lg px-4 py-3 focus:outline-none focus:border-accent">
+                <input type="text" placeholder="Full Name (as on ID)" class="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-lg px-4 py-3 focus:outline-none focus:border-accent text-black dark:text-white" required>
+                <input type="email" placeholder="Email Address" class="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-lg px-4 py-3 focus:outline-none focus:border-accent text-black dark:text-white" required>
+                <select class="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-lg px-4 py-3 focus:outline-none focus:border-accent text-slate-500 dark:text-slate-400 font-medium" required>
+                    <option value="" disabled selected>Select Your Adrenaline Mission Plan</option>
+                    <option value="thermal">Thermal Glide — $299</option>
+                    <option value="xc">Cross-Country Mission — $399</option>
+                    <option value="acro">Ultimate Acro Run — $499</option>
+                </select>
                 <div class="flex items-center gap-3 text-left">
-                    <input type="checkbox" id="waiver" class="w-5 h-5 text-accent rounded focus:ring-accent accent-accent">
-                    <label for="waiver" class="text-sm text-black dark:text-slate-400">I agree to sign the digital <a href="#" class="text-accent underline">Liability Waiver</a> before flight.</label>
+                    <input type="checkbox" id="waiver" class="w-5 h-5 text-accent rounded focus:ring-accent accent-accent" required>
+                    <label for="waiver" class="text-sm text-slate-600 dark:text-slate-400">I agree to sign the digital <a href="#" class="text-accent underline font-bold">Liability Waiver</a> before flight.</label>
                 </div>
             </form>
             
-            <button class="w-full max-w-xl bg-accent text-white px-8 py-4 rounded-xl font-bold text-xl shadow-lg shadow-accent/30 hover:-translate-y-1 transition-transform">
-                Lock In My Flight - $399
+            <button class="w-full max-w-xl btn-premium bg-accent text-white px-8 py-4 rounded-full font-bold text-xl shadow-lg shadow-accent/30">
+                Lock In My Mission Flight
             </button>
         </div>
     </section>

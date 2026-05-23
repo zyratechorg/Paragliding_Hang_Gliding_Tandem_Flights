@@ -126,15 +126,20 @@ document.addEventListener('DOMContentLoaded', () => {
     // 6. Sticky Header
     const header = document.getElementById('main-header');
     if (header) {
+        let isSticky = false;
         window.addEventListener('scroll', () => {
-            if (window.scrollY > 50) {
-                header.classList.add('shadow-lg', 'glass');
-                header.classList.remove('bg-transparent');
-            } else {
-                header.classList.remove('shadow-lg', 'glass');
-                header.classList.add('bg-transparent');
+            const shouldSticky = window.scrollY > 50;
+            if (shouldSticky !== isSticky) {
+                isSticky = shouldSticky;
+                if (shouldSticky) {
+                    header.classList.add('shadow-lg', 'glass');
+                    header.classList.remove('bg-transparent');
+                } else {
+                    header.classList.remove('shadow-lg', 'glass');
+                    header.classList.add('bg-transparent');
+                }
             }
-        });
+        }, { passive: true });
     }
 
     // 7. Active Link Highlighting
@@ -155,16 +160,31 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
+    // Highlight main Home button dropdown on desktop if we are on index.html or index-2.html
+    const isHomePage = currentPath === 'index.html' || currentPath === 'index-2.html' || currentPath === '';
+    if (isHomePage) {
+        const homeDropdownBtn = Array.from(document.querySelectorAll('nav button')).find(btn => btn.textContent.trim().startsWith('Home'));
+        if (homeDropdownBtn) {
+            homeDropdownBtn.classList.add('text-primary');
+            homeDropdownBtn.classList.remove('text-black', 'dark:text-white');
+        }
+    }
+
     // 8. Scroll to Top
     const scrollTopBtn = document.getElementById('scroll-top');
     if (scrollTopBtn) {
+        let isShown = false;
         window.addEventListener('scroll', () => {
-            if (window.scrollY > 300) {
-                scrollTopBtn.classList.add('show');
-            } else {
-                scrollTopBtn.classList.remove('show');
+            const shouldShow = window.scrollY > 300;
+            if (shouldShow !== isShown) {
+                isShown = shouldShow;
+                if (shouldShow) {
+                    scrollTopBtn.classList.add('show');
+                } else {
+                    scrollTopBtn.classList.remove('show');
+                }
             }
-        });
+        }, { passive: true });
 
         scrollTopBtn.addEventListener('click', () => {
             window.scrollTo({

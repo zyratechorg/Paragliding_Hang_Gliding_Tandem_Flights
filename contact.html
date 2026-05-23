@@ -16,7 +16,7 @@
                     colors: {
                         primary: '#0284c7',
                         'primary-dark': '#0369a1',
-                        accent: '#ea580c',
+                        accent: '#0ea5e9',
                     },
                     fontFamily: {
                         sans: ['Inter', 'sans-serif'],
@@ -44,10 +44,19 @@
 
                 <!-- Desktop Menu -->
                 <div class="hidden lg:flex items-center gap-8">
-                    <a href="index.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">Home</a>
-                    <a href="index-2.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">Home 2</a>
+                    <!-- Home Dropdown -->
+                    <div class="relative group py-3">
+                        <button class="flex items-center gap-1 text-black dark:text-white hover:text-primary font-medium transition-colors outline-none focus:outline-none">
+                            Home <i class="ph ph-caret-down text-sm transition-transform duration-300 group-hover:rotate-180"></i>
+                        </button>
+                        <!-- Dropdown Menu -->
+                        <div class="absolute top-full left-0 mt-1 w-40 rounded-xl glass bg-white/95 dark:bg-slate-900/95 border border-slate-200/50 dark:border-slate-800/50 shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50 py-2">
+                            <a href="index.html" class="block px-4 py-2 text-sm text-black dark:text-white hover:text-primary hover:bg-slate-100/50 dark:hover:bg-slate-800/50 transition-colors">Home 1</a>
+                            <a href="index-2.html" class="block px-4 py-2 text-sm text-black dark:text-white hover:text-primary hover:bg-slate-100/50 dark:hover:bg-slate-800/50 transition-colors">Home 2</a>
+                        </div>
+                    </div>
                     <a href="about.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">About</a>
-                    <a href="services.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">Services</a>
+                    <a href="services.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">Flights</a>
                     <a href="pricing.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">Pricing</a>
                     <a href="contact.html" class="text-black dark:text-white hover:text-primary font-medium transition-colors">Contact</a>
                 </div>
@@ -63,8 +72,12 @@
                         <i class="ph ph-moon text-xl dark-mode-icon"></i>
                         <i class="ph ph-sun text-xl light-mode-icon text-yellow-300"></i>
                     </button>
+                    <!-- Login -->
+                    <a href="login.html" id="header-login-link" class="hidden lg:flex btn-premium bg-primary text-white px-6 py-2.5 rounded-full font-semibold shadow-lg shadow-primary/30 hover:-translate-y-1 transition-transform">
+                        Login
+                    </a>
                     <!-- CTA -->
-                    <a href="booking.html" class="hidden lg:flex btn-premium bg-primary text-white px-6 py-2.5 rounded-full font-semibold shadow-lg shadow-primary/30 hover:-translate-y-1 transition-transform">
+                    <a href="booking.html" class="hidden lg:flex btn-premium bg-primary text-white px-6 py-2.5 rounded-full font-semibold shadow-lg shadow-primary/30 hover:-translate-y-1 transition-transform ml-2">
                         Book Now
                     </a>
 
@@ -83,11 +96,12 @@
         <a href="index.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Home</a>
         <a href="index-2.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Home 2</a>
         <a href="about.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">About</a>
-        <a href="services.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Services</a>
+        <a href="services.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Flights</a>
         <a href="pricing.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Pricing</a>
         <a href="contact.html" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Contact</a>
+        <a href="login.html" id="mobile-login-link" class="py-4 text-2xl font-bold border-b border-slate-100 dark:border-slate-800 text-black dark:text-slate-100 w-full text-center">Login</a>
         
-        <a href="booking.html" class="mt-8 bg-primary text-white text-center py-4 rounded-xl font-bold shadow-lg shadow-primary/20 w-full text-xl">Book Now</a>
+        <a href="booking.html" class="mt-8 btn-premium bg-primary text-white text-center py-4 rounded-full font-bold shadow-lg shadow-primary/20 w-full text-xl">Book Now</a>
     </div>
 
     <!-- Hero Section -->
@@ -186,7 +200,7 @@
                             <label class="block text-sm font-bold mb-2 uppercase tracking-wider text-black dark:text-slate-300">Message</label>
                             <textarea rows="5" placeholder="Tell us how we can help..." class="w-full bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl px-4 py-3 focus:outline-none focus:border-primary transition-colors"></textarea>
                         </div>
-                        <button type="submit" class="w-full bg-primary text-white py-4 rounded-xl font-bold text-lg shadow-lg shadow-primary/20 hover:shadow-xl hover:-translate-y-1 transition-all">
+                        <button type="submit" class="w-full btn-premium bg-primary text-white py-4 rounded-full font-bold text-lg shadow-lg shadow-primary/20 hover:shadow-xl hover:-translate-y-1 transition-all">
                             Send Adventure Request
                         </button>
                     </form>
